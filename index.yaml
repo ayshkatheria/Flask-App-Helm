@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  flask-app:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-14T07:03:18.916086332Z"
+    description: A Helm chart for Kubernetes
+    digest: db6d92ab5d7934593f3a8e98c0bd72303e51e241b47577d50c17b0a1e84ca3b1
+    name: flask-app
+    type: application
+    urls:
+    - flask-app-0.1.0.tgz
+    version: 0.1.0
+  mysqlchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-14T07:03:18.916993557Z"
+    description: A Helm chart for Kubernetes
+    digest: 4d386dc45c45790fb230890605216158fe0aa88093f734a093ad1684c5febbd4
+    name: mysqlchart
+    type: application
+    urls:
+    - mysqlchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-11-14T07:03:18.914779027Z"
