@@ -127,7 +127,19 @@ affinity: {}
 
 primary:
   persistence:
-    enabled: false
+    enabled: true
+    storageClass: "manual"
+    size: 5Gi
+    mountPath: /var/lib/mysql
+
+volumeMounts:
+  - name: mysql-storage
+    mountPath: /var/lib/mysql
+
+volumes:
+  - name: mysql-storage
+    persistentVolumeClaim:
+      claimName: mydb-mysqlchart
 
 env:
  - name: MYSQL_ROOT_PASSWORD

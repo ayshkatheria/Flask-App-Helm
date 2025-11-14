@@ -1,0 +1,14 @@
+{{- if .Values.primary.persistence.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mydb-mysqlchart
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: {{ .Values.primary.persistence.size }}
+  storageClassName: {{ .Values.primary.persistence.storageClass | quote }}
+{{- end }}
+
